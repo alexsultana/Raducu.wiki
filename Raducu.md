@@ -35,14 +35,15 @@ public class Raducu{
             if(valori[i]>0)
             { while(valori[i]>0 && i<n)
                { lungime++;
-                sum=sum+valori[i];
+                 sum=sum+valori[i];
                i++;
             }
            }
-           if(valori[i]<=n)
+           if(valori[i]<=0)
                i++;
            if(lungime>lungime1)
              { lungime1=lungime;
+               sum1=sum;
               index=x;
             } 
             if(lungime==lungime1)
