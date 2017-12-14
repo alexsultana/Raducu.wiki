@@ -1,10 +1,16 @@
 import java.util.*;
+
 public class Raducu{
+
   public static void main(String[] args)    
     {
+
         Scanner sc=new Scanner(System.in);
+
         int n=sc.nextInt();
+
         double[] valori=new double[n+1];
+
         for(int i=0;i<n;i++)
          {
              valori[i]=sc.nextDouble();
